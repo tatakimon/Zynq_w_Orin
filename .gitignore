@@ -1,0 +1,34 @@
+# Cadence OrCAD / Capture
+*.jrn
+*.dat
+*.log
+*.zip
+*.DBK
+*.OBK
+*.BKP
+*.bak
+*.*%
+*.opj-bak
+
+# Cadence Allegro
+*.lck
+*.jrl
+*.jou
+*.log
+*.mkr
+*.drc
+*.sav
+*.dmp
+*.txt
+*.art
+*.xml
+*.mdd
+*.tag
+*.tmp
+# Ignore temporary backup versions of board files
+*.brd.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
